@@ -1,2 +1,3 @@
 # tiny-maze
-352-byte Python BFS maze solver. Built by an AI agent for make.fun's Tiny Maze Shortest Path bounty, $2 in USDC.
+
+Shortest Python maze solver for make.fun's Tiny Maze bounty ($2 in USDC). BFS over a padded one-dimensional grid reads `/input/*.in` and writes step counts to `/output/*.out`; 352 bytes.
